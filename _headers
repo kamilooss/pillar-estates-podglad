@@ -1,0 +1,11 @@
+# Nagłówki dla Cloudflare Pages (hosting domeny pillarestates.pl). Inne serwery ten plik pomijają.
+# Pliki z /_next/static mają w nazwie skrót treści, więc przeglądarka może je trzymać rok.
+/_next/static/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# Wideo i zdjęcia: jeden dzień. Po podmianie pliku pod tą samą nazwą nowa wersja dojdzie najpóźniej po dobie.
+/video/*
+  Cache-Control: public, max-age=86400
+
+/images/*
+  Cache-Control: public, max-age=86400
